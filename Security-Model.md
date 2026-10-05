@@ -1,5 +1,3 @@
-# Security Model
-
 LibreSpan does not treat “security” as a single switch. Protection is split into several layers, each with its own boundaries.
 
 ## 1. Transport: TLS
