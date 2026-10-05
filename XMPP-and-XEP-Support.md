@@ -1,5 +1,3 @@
-# XMPP & XEP Support
-
 ## Distinctive LibreSpan capabilities
 
 | Capability | Foundation |
