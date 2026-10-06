@@ -1,4 +1,4 @@
-LibreSpan 0.9 is the current beta line.
+LibreSpan 0.9.x is the current beta line. The latest release is 0.9.1
 
 The primary goal of this phase is to stabilize the public Android client, validate compatibility with real XMPP servers, and remove blockers before a stable release.
 
