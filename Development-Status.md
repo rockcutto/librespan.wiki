@@ -1,71 +1,116 @@
-LibreSpan 0.9.x is the current beta line. The latest release is 0.9.1
+*Last updated: December 20, 2026*
 
-The primary goal of this phase is to stabilize the public Android client, validate compatibility with real XMPP servers, and remove blockers before a stable release.
+## Current Development Status
 
-## Already in the current line
+LibreSpan 0.9.x remains the public beta series.
 
-- OMEMO.
-- Secure Content Store.
-- Protected text/media paths.
-- App Lock.
-- High Security.
-- MAM.
-- HTTP Upload.
-- UnifiedPush.
-- Stream Management.
-- Jingle/WebRTC calls.
-- MUC.
-- XEP-0359 stanza IDs.
-- XEP-0424 message retraction.
-- XEP-0425 message moderation.
-- XEP-0421 occupant IDs.
-- XEP-0401 account-creation invites.
+| Version | Status |
+|---|---|
+| 0.9.5 | Latest public release |
+| 0.9.6 | Release candidate — feature freeze |
 
-## Focus before stable release
+LibreSpan 0.9.5 is available through GitHub Releases and F-Droid.
 
-Priority goes to:
+Development of 0.9.6 has entered the release stabilization phase. New feature development is frozen while real-device testing and regression validation continue.
 
-1. crash/blocker fixes;
-2. security regressions;
-3. interoperability;
-4. data-integrity issues;
-5. call reliability;
-6. MUC/MAM correctness;
-7. UI polish when it does not increase stability risk.
+- [GitHub Releases](https://github.com/rockcutto/librespan/releases)
+- [F-Droid](https://f-droid.org/packages/com.librespan/)
+- [Release candidate branch](https://github.com/rockcutto/librespan/tree/fix/096-bug)
 
-## After 0.9
+## Current Capabilities
 
-Separate post-release workstreams may include:
+- OMEMO end-to-end encryption.
+- Secure Content Store with protected message and media storage.
+- App Lock and optional High Security mode.
+- Local message search.
+- Audio and video calls via Jingle/WebRTC.
+- Multi-user chats (MUC).
+- Message Archive Management (MAM).
+- HTTP File Upload.
+- UnifiedPush notifications.
+- XMPP Stream Management.
+- Stanza and occupant identifiers.
+- Message retraction and moderation.
+- Account creation via invitations.
+- Integrated chat media gallery.
+- Modern, customizable Android interface.
 
-- OMEMO 2;
-- rich media based on newer XMPP/XEP mechanisms;
-- additional security hardening;
-- further local transport and networking improvements;
-- deeper documentation and independent review.
+## LibreSpan 0.9.6
 
-## Why there are no dates
+### Security
 
-The roadmap is not a promise of a release date.
+- Strict inbound XMPP XML Security Layer enabled by default.
+- XML structure validation and resource limits.
+- Regression tests for malformed XML and connection lifecycle isolation.
+- Dedicated XML fuzzing infrastructure.
+- XML security observation and diagnostics.
+- Upstream XML and TLS security fixes.
+- Updated Bouncy Castle cryptographic library.
+- Improvements to Secure Content Store reliability and recovery.
 
-Priorities may change when:
+### Synchronization and Reliability
 
-- a security blocker is discovered;
-- a data-loss issue appears;
-- interoperability breaks;
-- a server implementation exposes a new edge case;
-- F-Droid or Android introduces a mandatory requirement.
+- More resilient MAM and MUC history recovery.
+- Improved message identity verification and deduplication.
+- Safer handling of archived message corrections.
+- Improved recovery after interrupted connections.
+- Automatic background history recovery bounded to the last five days.
+- Older history remains accessible through manual scrolling.
+- More efficient protected content persistence.
+- Reduced overhead from background UI updates.
 
-## How to help
+### Privacy and Usability
 
-Useful contributions include:
+- Local ignore list for individual group chat participants.
+- Optional removal of known tracking parameters from web links.
+- Compact visual representation of long URLs.
+- Selection of supported external camera applications.
+- Improved outgoing media album handling.
+- More consistent interface spacing, transitions and unread indicators.
+- Unified developer diagnostics interface.
 
-- reproducible bug reports;
-- testing across Android devices;
-- testing different XMPP servers;
-- interoperability testing with other XMPP clients;
-- security review;
-- code review;
-- documentation;
-- translations.
+## Priorities
 
-When opening an issue, include the LibreSpan version, Android version, and the smallest reproducible scenario.
+- Security and data integrity.
+- Crash prevention and regression fixes.
+- Compatibility with different XMPP servers and clients.
+- Reliable message delivery and history synchronization.
+- Call and notification reliability.
+- Performance and interface consistency.
+- Documentation and translations.
+
+
+## Future Development
+
+Potential workstreams beyond the 0.9.x series include:
+
+- OMEMO 2 support.
+- Adoption of newer XMPP extensions.
+- Further security and privacy improvements.
+- Networking and performance improvements.
+- Continued interface refinement.
+- Independent security review and expanded technical documentation.
+
+These are development directions, not release commitments.
+
+
+## How to Contribute
+
+Contributions are welcome in the following areas:
+
+- Reproducible bug reports.
+- Testing on different Android devices.
+- XMPP server and client interoperability testing.
+- Security research and code review.
+- Documentation and localization.
+
+Please include the application version, Android version and steps to reproduce the issue when submitting a bug report.
+
+- [Issue Tracker](https://github.com/rockcutto/librespan/issues)
+- [Weblate Translations](https://hosted.weblate.org/projects/librespan/)
+
+---
+
+[Home](Home) · [Security](Security-Model) · [XMPP/XEPs](XMPP-and-XEP-Support) · [Build](Build-and-Reproducibility) · [FAQ](FAQ-and-Known-Limitations)
+
+LibreSpan — open-source XMPP for Android.
