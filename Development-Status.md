@@ -109,8 +109,3 @@ Please include the application version, Android version and steps to reproduce t
 - [Issue Tracker](https://github.com/rockcutto/librespan/issues)
 - [Weblate Translations](https://hosted.weblate.org/projects/librespan/)
 
----
-
-[Home](Home) · [Security](Security-Model) · [XMPP/XEPs](XMPP-and-XEP-Support) · [Build](Build-and-Reproducibility) · [FAQ](FAQ-and-Known-Limitations)
-
-LibreSpan — open-source XMPP for Android.
